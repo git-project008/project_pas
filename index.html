@@ -5,9 +5,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- SEO Tags: Title, Deskripsi, dan Icon -->
-  <title>Mentari Kopi - Sapa Pagimu dengan Kehangatan Mentari</title>
+  <title>Mentari Resort & Villas | Surga Tropis Mewah di Tepi Pantai</title>
   <meta name="description"
-    content="Selamat datang di Mentari Kopi, sebuah coffee shop kecil yang menyajikan kopi berkualitas tinggi dengan suasana hangat, cerah, dan ramah di sudut kota.">
+    content="Selamat datang di Mentari Resort & Villas. Nikmati liburan tropis mewah tak terlupakan dengan pemandangan langsung ke laut lepas, vila pribadi, kolam renang infinity, dan pelayanan bintang lima.">
 
   <!-- Memuat Lembar Gaya CSS Sentral -->
   <link rel="stylesheet" href="style.css">
@@ -20,10 +20,10 @@
        ========================================= -->
   <header class="main-header" id="header">
     <div class="container nav-container">
-      <!-- Identitas Kafe / Logo -->
+      <!-- Identitas Resort / Logo -->
       <a href="index.html" class="logo-link" id="nav-logo">
-        <img src="assets/logo.svg" alt="Mentari Kopi Logo" class="logo-img">
-        <span class="logo-text">Mentari<span>Kopi</span></span>
+        <img src="assets/logo.svg" alt="Mentari Resort Logo" class="logo-img">
+        <span class="logo-text">Mentari<span>Resort</span></span>
       </a>
 
       <!-- Menu Navigasi Utama -->
@@ -31,7 +31,8 @@
         <ul class="nav-menu">
           <li><a href="index.html" class="nav-link active" id="nav-home">Beranda</a></li>
           <li><a href="about.html" class="nav-link" id="nav-about">Tentang Kami</a></li>
-          <li><a href="menu.html" class="nav-link" id="nav-menu">Menu</a></li>
+          <li><a href="facilities.html" class="nav-link" id="nav-facilities">Fasilitas</a></li>
+          <li><a href="contact.html" class="nav-link" id="nav-contact">Kontak</a></li>
         </ul>
       </nav>
     </div>
@@ -42,19 +43,18 @@
        ========================================= -->
   <main>
 
-    <!-- 1. HERO SECTION (Flexbox & Keyframe Animation) -->
+    <!-- 1. HERO SECTION (Flexbox Layout & Keyframe Animation) -->
     <section class="hero-section container fade-in" id="hero">
       <div class="hero-grid">
         <!-- Konten Teks Hero -->
         <div class="hero-content">
-          <span class="hero-badge">☕ Kedai Kopi Lokal Pilihan Anda</span>
-          <h1 class="hero-title">Sapa Pagimu dengan Kehangatan <span>Mentari</span></h1>
+          <span class="hero-badge">🌴 Tempat Pelarian Tropis Terbaik Anda</span>
+          <h1 class="hero-title">Temukan Keindahan Liburan di <span>Mentari Resort</span></h1>
           <p class="hero-description">
-            Mentari Kopi hadir untuk menyinari hari-harimu dengan cita rasa kopi premium asli nusantara. Diseduh dengan
-            cinta oleh barista berpengalaman dalam atmosfer kedai yang hangat, cerah, dan menginspirasi.
+            Sambut pagi Anda dengan kehangatan mentari tropis dan suara ombak yang menenangkan. Kami menghadirkan kemewahan berkelas, kenyamanan vila pribadi, serta keindahan alam pesisir pantai eksklusif yang dirancang khusus untuk kedamaian jiwa Anda.
           </p>
           <div class="hero-actions">
-            <a href="menu.html" class="btn btn-primary" id="hero-cta-primary">Lihat Menu Kami</a>
+            <a href="facilities.html" class="btn btn-primary" id="hero-cta-primary">Lihat Akomodasi</a>
             <a href="about.html" class="btn btn-secondary" id="hero-cta-secondary">Pelajari Kisah Kami</a>
           </div>
         </div>
@@ -62,7 +62,7 @@
         <!-- Gambar Ilustrasi Hero -->
         <div class="hero-image-container">
           <div class="hero-img-wrapper">
-            <img src="assets/hero.png" alt="Suasana hangat dan cerah di Mentari Kopi" class="hero-img">
+            <img src="assets/resort-hero.png" alt="Pemandangan indah Mentari Resort & Villas dengan kolam renang di tepi pantai" class="hero-img">
           </div>
         </div>
       </div>
@@ -73,78 +73,76 @@
       <div class="container">
         <!-- Header Section -->
         <div class="section-header fade-in animation-delay-1">
-          <h2 class="section-title">Mengapa Memilih Mentari Kopi?</h2>
-          <p class="section-subtitle">Kami mendedikasikan setiap detail untuk menghadirkan pengalaman ngopi terbaik yang
-            sederhana dan berkesan.</p>
+          <span class="section-subtitle">Mengapa Memilih Kami</span>
+          <h2 class="section-title">Kenyamanan Mewah yang <span>Alami</span></h2>
+          <p class="section-desc">Kami mendedikasikan setiap detail pelayanan untuk mewujudkan pengalaman liburan tropis terbaik yang nyaman, damai, dan berkesan.</p>
         </div>
 
         <!-- Grid Kartu Keunggulan -->
         <div class="features-grid fade-in animation-delay-2">
-          <!-- Kartu 1: Biji Kopi Pilihan -->
-          <article class="feature-card" id="feature-coffee">
-            <span class="feature-icon">🌱</span>
-            <h3 class="feature-card-title">Biji Kopi Pilihan</h3>
-            <p class="feature-card-desc">100% menggunakan biji kopi arabika dan robusta pilihan terbaik dari petani
-              lokal Indonesia yang segar dan berkualitas tinggi.</p>
+          <!-- Kartu 1: Pemandangan Laut Lepas -->
+          <article class="feature-card" id="feature-beachfront">
+            <span class="feature-icon">🌅</span>
+            <h3 class="feature-card-title">Lokasi Tepi Pantai</h3>
+            <p class="feature-card-desc">Terletak persis di garis pantai berpasir putih bersih dengan akses eksklusif langsung ke laut lepas biru yang memesona.</p>
           </article>
 
-          <!-- Kartu 2: Tempat yang Nyaman -->
-          <article class="feature-card" id="feature-cozy">
-            <span class="feature-icon">☀️</span>
-            <h3 class="feature-card-title">Suasana Hangat & Cerah</h3>
-            <p class="feature-card-desc">Konsep ruangan minimalis cerah dengan cahaya matahari alami. Sangat nyaman
-              untuk bekerja, belajar, atau sekadar berbincang hangat.</p>
+          <!-- Kartu 2: Vila Pribadi Mewah -->
+          <article class="feature-card" id="feature-villa">
+            <span class="feature-icon">🏡</span>
+            <h3 class="feature-card-title">Vila & Suite Eksklusif</h3>
+            <p class="feature-card-desc">Kamar berdesain klasik-modern dengan kolam renang pribadi, ruang bersantai terbuka, dan fasilitas modern berkelas dunia.</p>
           </article>
 
-          <!-- Kartu 3: Pelayanan Ramah -->
-          <article class="feature-card" id="feature-friendly">
-            <span class="feature-icon">smile😊</span>
-            <h3 class="feature-card-title">Layanan Sepenuh Hati</h3>
-            <p class="feature-card-desc">Setiap senyuman barista kami siap menyambut dan melayani Anda dengan kehangatan
-              layaknya keluarga sendiri.</p>
+          <!-- Kartu 3: Restoran Kuliner Lokal & Internasional -->
+          <article class="feature-card" id="feature-culinary">
+            <span class="feature-icon">🍽️</span>
+            <h3 class="feature-card-title">Kuliner Premium</h3>
+            <p class="feature-card-desc">Sajian hidangan laut segar khas nusantara dan menu internasional berkelas buatan chef terbaik kami di tepi pantai.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 3. INFO LOKASI & JAM OPERASIONAL (Flexbox Layout) -->
-    <section class="info-section container" id="info">
-      <div class="info-flex fade-in">
-        <!-- Informasi Operasional Kedai -->
-        <div class="info-content">
-          <h2 class="section-title">Mari Berkunjung!</h2>
-          <p class="section-subtitle">Luangkan waktu sejenak dari aktivitas padat Anda untuk menikmati kehangatan
-            segelas kopi di tempat kami.</p>
+    <!-- 3. PROMO / CAMPAIGN BANNER SECTION (Flexbox Layout & Styling) -->
+    <section class="campaign-section container fade-in" id="campaign">
+      <div class="campaign-card">
+        <h2>Nikmati Paket Eksklusif Musim Panas</h2>
+        <p>
+          Rasakan pengalaman menginap mewah 3 hari 2 malam di Oceanfront Villa kami, lengkap dengan floating breakfast, spa terapi gratis untuk dua orang, dan makan malam romantis di tepi pantai.
+        </p>
+        <a href="contact.html" class="btn btn-secondary" style="border-color: #FFFFFF; color: #FFFFFF;" id="campaign-cta">Hubungi Layanan Tamu</a>
+      </div>
+    </section>
 
-          <ul class="info-list">
-            <li class="info-item">
-              <span class="info-label">Senin - Jumat</span>
-              <span class="info-value">: 08:00 WIB - 22:00 WIB</span>
-            </li>
-            <li class="info-item">
-              <span class="info-label">Sabtu - Minggu</span>
-              <span class="info-value">: 09:00 WIB - 23:00 WIB</span>
-            </li>
-            <li class="info-item">
-              <span class="info-label">Alamat Kedai</span>
-              <span class="info-value">: Jl. Mentari Cerah No. 12, Kota Tangerang Selatan</span>
-            </li>
-            <li class="info-item">
-              <span class="info-label">Hubungi Kami</span>
-              <span class="info-value">: +62 812-3456-7890</span>
-            </li>
-          </ul>
+    <!-- 4. TESTIMONIALS SECTION (CSS Grid) -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="container">
+        <!-- Header Section -->
+        <div class="section-header fade-in">
+          <span class="section-subtitle">Ulasan Para Tamu</span>
+          <h2 class="section-title">Kisah Nyata dari Pengalaman <span>Mereka</span></h2>
         </div>
 
-        <!-- Representasi Peta Visual (Bebas Over-engineering) -->
-        <div class="info-map-container" id="map-area">
-          <div class="map-placeholder">
-            <div class="map-icon">📍</div>
-            <div class="map-title">Lokasi Mentari Kopi</div>
-            <p class="map-address">Jl. Mentari Cerah No. 12, Tangerang Selatan</p>
-            <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm"
-              id="btn-open-maps" style="padding: 8px 18px; font-size: 13px;">Buka di Google Maps</a>
-          </div>
+        <!-- Grid Testimonial -->
+        <div class="testimonials-grid fade-in animation-delay-1">
+          <!-- Testimonial 1 -->
+          <blockquote class="testimonial-card">
+            <p class="testimonial-text">
+              "Menginap di Mentari Resort & Villas adalah keputusan terbaik untuk liburan keluarga kami. Pemandangan matahari terbit dari kolam renang infinity sangat menakjubkan, dan pelayanannya luar biasa ramah!"
+            </p>
+            <cite class="testimonial-author">Andini Wulandari</cite>
+            <div class="testimonial-title">Tamu Keluarga - Jakarta</div>
+          </blockquote>
+
+          <!-- Testimonial 2 -->
+          <blockquote class="testimonial-card">
+            <p class="testimonial-text">
+              "Tempat yang sangat tenang, bersih, dan privat. Sangat cocok bagi siapa saja yang ingin lari sejenak dari hiruk-pikuk perkotaan untuk menyegarkan pikiran. Spa terapinya wajib dicoba!"
+            </p>
+            <cite class="testimonial-author">Rian Nugraha</cite>
+            <div class="testimonial-title">Solo Traveler - Bandung</div>
+          </blockquote>
         </div>
       </div>
     </section>
@@ -159,11 +157,10 @@
       <!-- Kolom 1: Branding -->
       <div class="footer-brand">
         <a href="index.html" class="footer-logo" id="footer-brand-logo">
-          <img src="assets/logo.svg" alt="Mentari Kopi Logo">
-          <span>Mentari Kopi</span>
+          <img src="assets/logo.svg" alt="Mentari Resort Logo">
+          <span>Mentari<span>Resort</span></span>
         </a>
-        <p class="footer-desc">Menyajikan secangkir kehangatan dan inspirasi setiap pagi untuk memulai hari Anda dengan
-          senyuman cerah.</p>
+        <p class="footer-desc">Menghadirkan kehangatan liburan tropis mewah dengan kenyamanan berkelas bintang lima tepat di tepi pantai impian Anda.</p>
         <div class="footer-socials">
           <a href="#" class="social-icon" aria-label="Instagram">IG</a>
           <a href="#" class="social-icon" aria-label="Facebook">FB</a>
@@ -177,7 +174,8 @@
         <ul class="footer-menu">
           <li><a href="index.html" class="footer-link">Beranda</a></li>
           <li><a href="about.html" class="footer-link">Tentang Kami</a></li>
-          <li><a href="menu.html" class="footer-link">Menu</a></li>
+          <li><a href="facilities.html" class="footer-link">Fasilitas</a></li>
+          <li><a href="contact.html" class="footer-link">Kontak</a></li>
         </ul>
       </div>
 
@@ -186,16 +184,16 @@
         <h4>Hubungi Kami</h4>
         <ul class="footer-contact-list">
           <li class="contact-item">
-            <span class="contact-label">Telepon:</span>
-            <span>+62 812-3456-7890</span>
+            <span class="contact-label">Telepon & WhatsApp:</span>
+            <span>+62 812-9876-5432</span>
           </li>
           <li class="contact-item">
-            <span class="contact-label">Email:</span>
-            <span>halo@mentarikopi.com</span>
+            <span class="contact-label">Email Hubungan Tamu:</span>
+            <span>info@mentariresort.com</span>
           </li>
           <li class="contact-item">
-            <span class="contact-label">Lokasi:</span>
-            <span>Jl. Mentari Cerah No. 12, Tangsel</span>
+            <span class="contact-label">Lokasi Resort:</span>
+            <span>Jl. Pantai Nusa Indah No. 88, Badung, Bali</span>
           </li>
         </ul>
       </div>
@@ -203,7 +201,7 @@
 
     <!-- Hak Cipta -->
     <div class="container footer-copyright">
-      <p>&copy; 2026 Mentari Kopi. Hak Cipta Dilindungi. Dibuat untuk Proyek Company Profile Sederhana.</p>
+      <p>&copy; 2026 Mentari Resort & Villas. Hak Cipta Dilindungi. Proyek Ujian Akhir Semester PPLG - SMK Letris Indonesia 2.</p>
     </div>
   </footer>
 

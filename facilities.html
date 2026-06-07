@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO Tags: Title, Deskripsi, dan Icon -->
+  <title>Fasilitas & Akomodasi | Mentari Resort & Villas</title>
+  <meta name="description"
+    content="Lihat berbagai pilihan akomodasi mewah kami seperti Oceanfront Villa dan Garden Suite, serta fasilitas relaksasi Tirta Wellness Spa di Mentari Resort.">
+
+  <!-- Memuat Lembar Gaya CSS Sentral -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- =========================================
+       BAGIAN HEADER & NAVIGASI (Semantic HTML)
+       ========================================= -->
+  <header class="main-header" id="header">
+    <div class="container nav-container">
+      <!-- Identitas Resort / Logo -->
+      <a href="index.html" class="logo-link" id="nav-logo">
+        <img src="assets/logo.svg" alt="Mentari Resort Logo" class="logo-img">
+        <span class="logo-text">Mentari<span>Resort</span></span>
+      </a>
+
+      <!-- Menu Navigasi Utama -->
+      <nav aria-label="Navigasi Utama">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link" id="nav-home">Beranda</a></li>
+          <li><a href="about.html" class="nav-link" id="nav-about">Tentang Kami</a></li>
+          <li><a href="facilities.html" class="nav-link active" id="nav-facilities">Fasilitas</a></li>
+          <li><a href="contact.html" class="nav-link" id="nav-contact">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================================
+       KONTEN UTAMA (Semantic HTML)
+       ========================================= -->
+  <main>
+
+    <!-- FASILITAS & AKOMODASI LIST SECTION (CSS Grid & Interactive Hover Effects) -->
+    <section class="menu-section container fade-in" id="facilities-list">
+      <!-- Header Section -->
+      <div class="section-header">
+        <span class="section-subtitle">Pelayanan & Kenyamanan Kami</span>
+        <h1 class="section-title">Akomodasi & Fasilitas <span>Pilihan</span></h1>
+        <p class="section-desc">Pilihlah akomodasi impian Anda atau nikmati fasilitas spa relaksasi terbaik yang dirancang untuk kepuasan menginap Anda.</p>
+      </div>
+
+      <!-- Grid Kartu Fasilitas -->
+      <div class="menu-grid">
+        
+        <!-- Kartu 1: Oceanfront Pool Villa -->
+        <article class="menu-card" id="facility-ocean-villa">
+          <div class="menu-img-wrapper">
+            <img src="assets/villa-ocean.png" alt="Interior mewah Oceanfront Pool Villa dengan kolam renang pribadi menghadap laut" class="menu-img">
+            <span class="menu-tag">Terpopuler</span>
+          </div>
+          <div class="menu-info">
+            <div class="menu-title-row">
+              <h3 class="menu-card-title">Oceanfront Pool Villa</h3>
+              <span class="menu-price">Rp 4.500k / malam</span>
+            </div>
+            <p class="menu-card-desc">
+              Bangun tidur langsung menghadap pemandangan samudra lepas yang spektakuler. Vila mewah ini dilengkapi tempat tidur ukuran king, kolam renang pribadi tak terbatas di balkon luar, bath-tub, serta akses langsung ke pasir pantai.
+            </p>
+            <div class="menu-footer-row">
+              <span class="menu-rating">★★★★★ 4.9</span>
+              <span>• Maksimal 2 Dewasa</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Kartu 2: Garden Sanctuary Suite -->
+        <article class="menu-card" id="facility-garden-suite">
+          <div class="menu-img-wrapper">
+            <img src="assets/villa-garden.png" alt="Desain tenang Garden Sanctuary Suite yang asri dikelilingi pepohonan tropis" class="menu-img">
+            <span class="menu-tag">Tenang & Damai</span>
+          </div>
+          <div class="menu-info">
+            <div class="menu-title-row">
+              <h3 class="menu-card-title">Garden Sanctuary Suite</h3>
+              <span class="menu-price">Rp 2.800k / malam</span>
+            </div>
+            <p class="menu-card-desc">
+              Pilihan sempurna untuk ketenangan jiwa yang dikelilingi oleh taman tropis rimbun. Dilengkapi dengan teras santai pribadi di ruang terbuka, shower dengan konsep alam semi-outdoor, serta desain interior minimalis bernuansa kayu alami.
+            </p>
+            <div class="menu-footer-row">
+              <span class="menu-rating">★★★★☆ 4.8</span>
+              <span>• Maksimal 2 Dewasa, 1 Anak</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Kartu 3: Tirta Wellness Spa -->
+        <article class="menu-card" id="facility-wellness-spa">
+          <div class="menu-img-wrapper">
+            <img src="assets/spa-wellness.png" alt="Fasilitas pijat relaksasi luar ruangan di tepi laut Tirta Wellness Spa" class="menu-img">
+            <span class="menu-tag">Kesehatan</span>
+          </div>
+          <div class="menu-info">
+            <div class="menu-title-row">
+              <h3 class="menu-card-title">Tirta Wellness Spa</h3>
+              <span class="menu-price">Mulai Rp 450k</span>
+            </div>
+            <p class="menu-card-desc">
+              Segarkan raga dan tenangkan pikiran Anda di paviliun spa tepi pantai kami yang ditiup angin laut sepoi-sepoi. Nikmati pijatan terapi tradisional Bali, aromaterapi bunga tropis segar, serta lulur herbal buatan herbalis kami.
+            </p>
+            <div class="menu-footer-row">
+              <span class="menu-rating">★★★★★ 5.0</span>
+              <span>• Reservasi Diperlukan</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================
+       BAGIAN FOOTER (Semantic HTML)
+       ========================================= -->
+  <footer class="main-footer" id="footer">
+    <div class="container footer-grid">
+      <!-- Kolom 1: Branding -->
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo" id="footer-brand-logo">
+          <img src="assets/logo.svg" alt="Mentari Resort Logo">
+          <span>Mentari<span>Resort</span></span>
+        </a>
+        <p class="footer-desc">Menghadirkan kehangatan liburan tropis mewah dengan kenyamanan berkelas bintang lima tepat di tepi pantai impian Anda.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon" aria-label="Instagram">IG</a>
+          <a href="#" class="social-icon" aria-label="Facebook">FB</a>
+          <a href="#" class="social-icon" aria-label="Twitter">TW</a>
+        </div>
+      </div>
+
+      <!-- Kolom 2: Navigasi Tautan Cepat -->
+      <div class="footer-links-col">
+        <h4>Navigasi</h4>
+        <ul class="footer-menu">
+          <li><a href="index.html" class="footer-link">Beranda</a></li>
+          <li><a href="about.html" class="footer-link">Tentang Kami</a></li>
+          <li><a href="facilities.html" class="footer-link">Fasilitas</a></li>
+          <li><a href="contact.html" class="footer-link">Kontak</a></li>
+        </ul>
+      </div>
+
+      <!-- Kolom 3: Informasi Kontak -->
+      <div class="footer-contact-col">
+        <h4>Hubungi Kami</h4>
+        <ul class="footer-contact-list">
+          <li class="contact-item">
+            <span class="contact-label">Telepon & WhatsApp:</span>
+            <span>+62 812-9876-5432</span>
+          </li>
+          <li class="contact-item">
+            <span class="contact-label">Email Hubungan Tamu:</span>
+            <span>info@mentariresort.com</span>
+          </li>
+          <li class="contact-item">
+            <span class="contact-label">Lokasi Resort:</span>
+            <span>Jl. Pantai Nusa Indah No. 88, Badung, Bali</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Hak Cipta -->
+    <div class="container footer-copyright">
+      <p>&copy; 2026 Mentari Resort & Villas. Hak Cipta Dilindungi. Proyek Ujian Akhir Semester PPLG - SMK Letris Indonesia 2.</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>
