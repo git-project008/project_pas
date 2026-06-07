@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="60" height="60">
+  <!-- Sun (Mentari) -->
+  <circle cx="50" cy="35" r="18" fill="#E67E22" opacity="0.9" />
+  <!-- Sun Rays -->
+  <line x1="50" y1="10" x2="50" y2="14" stroke="#E67E22" stroke-width="3" stroke-linecap="round" />
+  <line x1="50" y1="56" x2="50" y2="60" stroke="#E67E22" stroke-width="3" stroke-linecap="round" />
+  <line x1="25" y1="35" x2="29" y2="35" stroke="#E67E22" stroke-width="3" stroke-linecap="round" />
+  <line x1="71" y1="35" x2="75" y2="35" stroke="#E67E22" stroke-width="3" stroke-linecap="round" />
+  <line x1="32.3" y1="17.3" x2="35.1" y2="20.1" stroke="#E67E22" stroke-width="3" stroke-linecap="round" />
+  <line x1="64.9" y1="49.9" x2="67.7" y2="52.7" stroke="#E67E22" stroke-width="3" stroke-linecap="round" />
+  <line x1="32.3" y1="52.7" x2="35.1" y2="49.9" stroke="#E67E22" stroke-width="3" stroke-linecap="round" />
+  <line x1="64.9" y1="20.1" x2="67.7" y2="17.3" stroke="#E67E22" stroke-width="3" stroke-linecap="round" />
+  
+  <!-- Coffee Cup (Cokelat Kopi) -->
+  <path d="M30 60 C30 73, 70 73, 70 60 Z" fill="#5C3D2E" />
+  <!-- Cup Handle -->
+  <path d="M70 63 C76 63, 76 70, 70 70" fill="none" stroke="#5C3D2E" stroke-width="4" stroke-linecap="round" />
+  <!-- Plate / Saucer -->
+  <path d="M25 74 L75 74 A 3 3 0 0 1 72 77 L28 77 A 3 3 0 0 1 25 74 Z" fill="#E67E22" />
+  <!-- Steam (Uap Hangat) -->
+  <path d="M42 54 Q40 48, 44 44 T42 36" fill="none" stroke="#E67E22" stroke-width="2.5" stroke-linecap="round" opacity="0.7" />
+  <path d="M50 54 Q48 48, 52 44 T50 36" fill="none" stroke="#E67E22" stroke-width="2.5" stroke-linecap="round" opacity="0.7" />
+  <path d="M58 54 Q56 48, 60 44 T58 36" fill="none" stroke="#E67E22" stroke-width="2.5" stroke-linecap="round" opacity="0.7" />
+</svg>

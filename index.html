@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO Tags: Title, Deskripsi, dan Icon -->
+  <title>Mentari Kopi - Sapa Pagimu dengan Kehangatan Mentari</title>
+  <meta name="description"
+    content="Selamat datang di Mentari Kopi, sebuah coffee shop kecil yang menyajikan kopi berkualitas tinggi dengan suasana hangat, cerah, dan ramah di sudut kota.">
+
+  <!-- Memuat Lembar Gaya CSS Sentral -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- =========================================
+       BAGIAN HEADER & NAVIGASI (Semantic HTML)
+       ========================================= -->
+  <header class="main-header" id="header">
+    <div class="container nav-container">
+      <!-- Identitas Kafe / Logo -->
+      <a href="index.html" class="logo-link" id="nav-logo">
+        <img src="assets/logo.svg" alt="Mentari Kopi Logo" class="logo-img">
+        <span class="logo-text">Mentari<span>Kopi</span></span>
+      </a>
+
+      <!-- Menu Navigasi Utama -->
+      <nav aria-label="Navigasi Utama">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link active" id="nav-home">Beranda</a></li>
+          <li><a href="about.html" class="nav-link" id="nav-about">Tentang Kami</a></li>
+          <li><a href="menu.html" class="nav-link" id="nav-menu">Menu</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================================
+       KONTEN UTAMA (Semantic HTML)
+       ========================================= -->
+  <main>
+
+    <!-- 1. HERO SECTION (Flexbox & Keyframe Animation) -->
+    <section class="hero-section container fade-in" id="hero">
+      <div class="hero-grid">
+        <!-- Konten Teks Hero -->
+        <div class="hero-content">
+          <span class="hero-badge">☕ Kedai Kopi Lokal Pilihan Anda</span>
+          <h1 class="hero-title">Sapa Pagimu dengan Kehangatan <span>Mentari</span></h1>
+          <p class="hero-description">
+            Mentari Kopi hadir untuk menyinari hari-harimu dengan cita rasa kopi premium asli nusantara. Diseduh dengan
+            cinta oleh barista berpengalaman dalam atmosfer kedai yang hangat, cerah, dan menginspirasi.
+          </p>
+          <div class="hero-actions">
+            <a href="menu.html" class="btn btn-primary" id="hero-cta-primary">Lihat Menu Kami</a>
+            <a href="about.html" class="btn btn-secondary" id="hero-cta-secondary">Pelajari Kisah Kami</a>
+          </div>
+        </div>
+
+        <!-- Gambar Ilustrasi Hero -->
+        <div class="hero-image-container">
+          <div class="hero-img-wrapper">
+            <img src="assets/hero.png" alt="Suasana hangat dan cerah di Mentari Kopi" class="hero-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. HIGHLIGHT / FEATURES SECTION (CSS Grid & Hover Effects) -->
+    <section class="features-section" id="features">
+      <div class="container">
+        <!-- Header Section -->
+        <div class="section-header fade-in animation-delay-1">
+          <h2 class="section-title">Mengapa Memilih Mentari Kopi?</h2>
+          <p class="section-subtitle">Kami mendedikasikan setiap detail untuk menghadirkan pengalaman ngopi terbaik yang
+            sederhana dan berkesan.</p>
+        </div>
+
+        <!-- Grid Kartu Keunggulan -->
+        <div class="features-grid fade-in animation-delay-2">
+          <!-- Kartu 1: Biji Kopi Pilihan -->
+          <article class="feature-card" id="feature-coffee">
+            <span class="feature-icon">🌱</span>
+            <h3 class="feature-card-title">Biji Kopi Pilihan</h3>
+            <p class="feature-card-desc">100% menggunakan biji kopi arabika dan robusta pilihan terbaik dari petani
+              lokal Indonesia yang segar dan berkualitas tinggi.</p>
+          </article>
+
+          <!-- Kartu 2: Tempat yang Nyaman -->
+          <article class="feature-card" id="feature-cozy">
+            <span class="feature-icon">☀️</span>
+            <h3 class="feature-card-title">Suasana Hangat & Cerah</h3>
+            <p class="feature-card-desc">Konsep ruangan minimalis cerah dengan cahaya matahari alami. Sangat nyaman
+              untuk bekerja, belajar, atau sekadar berbincang hangat.</p>
+          </article>
+
+          <!-- Kartu 3: Pelayanan Ramah -->
+          <article class="feature-card" id="feature-friendly">
+            <span class="feature-icon">smile😊</span>
+            <h3 class="feature-card-title">Layanan Sepenuh Hati</h3>
+            <p class="feature-card-desc">Setiap senyuman barista kami siap menyambut dan melayani Anda dengan kehangatan
+              layaknya keluarga sendiri.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INFO LOKASI & JAM OPERASIONAL (Flexbox Layout) -->
+    <section class="info-section container" id="info">
+      <div class="info-flex fade-in">
+        <!-- Informasi Operasional Kedai -->
+        <div class="info-content">
+          <h2 class="section-title">Mari Berkunjung!</h2>
+          <p class="section-subtitle">Luangkan waktu sejenak dari aktivitas padat Anda untuk menikmati kehangatan
+            segelas kopi di tempat kami.</p>
+
+          <ul class="info-list">
+            <li class="info-item">
+              <span class="info-label">Senin - Jumat</span>
+              <span class="info-value">: 08:00 WIB - 22:00 WIB</span>
+            </li>
+            <li class="info-item">
+              <span class="info-label">Sabtu - Minggu</span>
+              <span class="info-value">: 09:00 WIB - 23:00 WIB</span>
+            </li>
+            <li class="info-item">
+              <span class="info-label">Alamat Kedai</span>
+              <span class="info-value">: Jl. Mentari Cerah No. 12, Kota Tangerang Selatan</span>
+            </li>
+            <li class="info-item">
+              <span class="info-label">Hubungi Kami</span>
+              <span class="info-value">: +62 812-3456-7890</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Representasi Peta Visual (Bebas Over-engineering) -->
+        <div class="info-map-container" id="map-area">
+          <div class="map-placeholder">
+            <div class="map-icon">📍</div>
+            <div class="map-title">Lokasi Mentari Kopi</div>
+            <p class="map-address">Jl. Mentari Cerah No. 12, Tangerang Selatan</p>
+            <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm"
+              id="btn-open-maps" style="padding: 8px 18px; font-size: 13px;">Buka di Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================
+       BAGIAN FOOTER (Semantic HTML)
+       ========================================= -->
+  <footer class="main-footer" id="footer">
+    <div class="container footer-grid">
+      <!-- Kolom 1: Branding -->
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo" id="footer-brand-logo">
+          <img src="assets/logo.svg" alt="Mentari Kopi Logo">
+          <span>Mentari Kopi</span>
+        </a>
+        <p class="footer-desc">Menyajikan secangkir kehangatan dan inspirasi setiap pagi untuk memulai hari Anda dengan
+          senyuman cerah.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon" aria-label="Instagram">IG</a>
+          <a href="#" class="social-icon" aria-label="Facebook">FB</a>
+          <a href="#" class="social-icon" aria-label="Twitter">TW</a>
+        </div>
+      </div>
+
+      <!-- Kolom 2: Navigasi Tautan Cepat -->
+      <div class="footer-links-col">
+        <h4>Navigasi</h4>
+        <ul class="footer-menu">
+          <li><a href="index.html" class="footer-link">Beranda</a></li>
+          <li><a href="about.html" class="footer-link">Tentang Kami</a></li>
+          <li><a href="menu.html" class="footer-link">Menu</a></li>
+        </ul>
+      </div>
+
+      <!-- Kolom 3: Informasi Kontak -->
+      <div class="footer-contact-col">
+        <h4>Hubungi Kami</h4>
+        <ul class="footer-contact-list">
+          <li class="contact-item">
+            <span class="contact-label">Telepon:</span>
+            <span>+62 812-3456-7890</span>
+          </li>
+          <li class="contact-item">
+            <span class="contact-label">Email:</span>
+            <span>halo@mentarikopi.com</span>
+          </li>
+          <li class="contact-item">
+            <span class="contact-label">Lokasi:</span>
+            <span>Jl. Mentari Cerah No. 12, Tangsel</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Hak Cipta -->
+    <div class="container footer-copyright">
+      <p>&copy; 2026 Mentari Kopi. Hak Cipta Dilindungi. Dibuat untuk Proyek Company Profile Sederhana.</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Schedule a smart e-bike test ride at Volt Kinetic's urban dealer hubs. Get in touch with our tech startup team for investor relations and retail support.">
+    <title>Contact & Test Ride Booking | Volt Kinetic Hub</title>
+    <link rel="stylesheet" href="css/style.css?v=1.1">
+</head>
+<body>
+
+    <!-- Cyber Grid Background Canvas -->
+    <canvas id="grid-canvas"></canvas>
+
+    <!-- Sticky Frosted Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" id="header-logo">
+                VOLT KINETIC<span class="logo-dot"></span>
+            </a>
+            
+            <nav class="nav-menu">
+                <ul class="nav-links">
+                    <li class="nav-link"><a href="index.html">Home</a></li>
+                    <li class="nav-link"><a href="about.html">About Startup</a></li>
+                    <li class="nav-link"><a href="shop.html">E-Shop</a></li>
+                    <li class="nav-link"><a href="customizer.html">Interactive Builder</a></li>
+                    <li class="nav-link active"><a href="contact.html">Contact Hub</a></li>
+                </ul>
+            </nav>
+            
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation menu">
+                <div class="hamburger"></div>
+            </button>
+        </div>
+    </header>
+
+    <!-- Heading Section -->
+    <section class="section" style="padding-top: 10rem; padding-bottom: 2rem;">
+        <div class="container">
+            <span class="badge badge-volt">Contact Interface // Comm Channels Active</span>
+            <h1 style="font-size: 3.5rem; letter-spacing: -2px; margin-top: 0.5rem;">CONTACT <span class="gradient-text">VOLT KINETIC</span></h1>
+            <p style="color: var(--text-secondary); max-width: 600px; margin-top: 1rem;">Connect with our design, investment, or technical support divisions. Schedule high-speed test rides or map our dealer network coordinates.</p>
+        </div>
+    </section>
+
+    <!-- Map & Form Grid Section -->
+    <section class="section" style="padding-top: 1rem;">
+        <div class="container grid-2">
+            
+            <!-- Left Pane: Inquiry & Test Ride Form -->
+            <div class="glass-card">
+                <h3 style="font-size: 1.8rem; margin-bottom: 0.5rem;">SCHEDULE DEPLOYMENT</h3>
+                <p style="font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 2rem;">Fill in your rider credentials to schedule a test ride or query startup operations.</p>
+                
+                <!-- Customizer detected active telemetry banner -->
+                <div id="inquiry-customizer-note" style="margin-bottom: 1.5rem;"></div>
+                
+                <form id="booking-inquiry-form" action="#" method="POST">
+                    
+                    <div class="form-group">
+                        <label for="rider-name" class="form-label">Rider Full Name</label>
+                        <input type="text" id="rider-name" class="form-control" placeholder="Elena Vance" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="rider-email" class="form-label">Comms Frequency (Email)</label>
+                        <input type="email" id="rider-email" class="form-control" placeholder="elena@voltkinetic.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Select Target Platform</label>
+                        <div class="model-picker-grid">
+                            <label class="model-radio">
+                                <input type="radio" name="target-platform" value="onex" class="model-radio-input" checked>
+                                <span class="model-radio-card">
+                                    <strong class="model-name">Volt One-X</strong>
+                                    <span class="model-type glow-text-volt">Bike</span>
+                                </span>
+                            </label>
+                            <label class="model-radio">
+                                <input type="radio" name="target-platform" value="urbans" class="model-radio-input">
+                                <span class="model-radio-card">
+                                    <strong class="model-name">Volt Urban-S</strong>
+                                    <span class="model-type glow-text-cyan">Scooter</span>
+                                </span>
+                            </label>
+                            <label class="model-radio">
+                                <input type="radio" name="target-platform" value="shadowr" class="model-radio-input">
+                                <span class="model-radio-card">
+                                    <strong class="model-name">Volt Shadow-R</strong>
+                                    <span class="model-type glow-text-coral">Board</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="hub-select" class="form-label">Urban Hub Location</label>
+                        <select id="hub-select" class="form-control" required style="background-color: var(--bg-secondary); cursor: pointer;">
+                            <option value="amst">Amsterdam Head Office // Netherlands</option>
+                            <option value="sf">San Francisco R&D Hub // USA</option>
+                            <option value="tky">Tokyo Logistics Hub // Japan</option>
+                            <option value="syd">Sydney Support Outpost // Australia</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="rider-message" class="form-label">Telemetry Request (Message)</label>
+                        <textarea id="rider-message" class="form-control" placeholder="Enter test ride dates, investment questions, or custom delivery specs..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-volt" style="width: 100%;">Transmit Telemetry</button>
+                    
+                </form>
+            </div>
+            
+            <!-- Right Pane: Interactive Star Map -->
+            <div class="map-canvas-container">
+                <span class="badge badge-cyan" style="position: absolute; top: 20px; left: 20px; z-index: 10;">Interactive Hub Coordinator</span>
+                
+                <canvas id="star-map"></canvas>
+                
+                <!-- Clicked Node Information overlay panel -->
+                <div class="map-overlay-panel">
+                    <span class="map-lbl" id="hub-status">Main Hub / Factory Floor</span>
+                    <h4 class="map-title" id="hub-title">Amsterdam Head Office</h4>
+                    <p class="map-desc" id="hub-coords"><strong>Coordinates:</strong> 52.3676° N, 4.9041° E</p>
+                    <p class="map-desc" id="hub-freq"><strong>Comms Frequency:</strong> VOLT-AMST-E1</p>
+                    <p class="map-desc" id="hub-tel"><strong>Hub Contact:</strong> +31 20 555 4910</p>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- FAQ Accordion Section -->
+    <section class="section" style="background-color: var(--bg-secondary); border-top: 1px solid rgba(255,255,255,0.02)">
+        <div class="container">
+            <div class="section-hdr">
+                <span class="badge badge-cyan section-subtitle">Quick FAQ Logs</span>
+                <h2 class="section-title">COMMON TELEMETRIES</h2>
+            </div>
+            
+            <div class="faq-container">
+                <!-- FAQ 1 -->
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <span class="faq-question">How does the Anti-Theft IoT mechanism work?</span>
+                        <div class="faq-icon"></div>
+                    </div>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            Every Volt Kinetic platform features an integrated biometric chip encrypted into the frame. If an unauthorized rider moves the vehicle, an encrypted GPS ping is triggered to the cloud network, freezing the motor instantly and broadcasting live coordinates to your smartphone app and local recovery squads.
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <span class="faq-question">Is training or licensing required for high-speed test rides?</span>
+                        <div class="faq-icon"></div>
+                    </div>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            No special license is required for standard assist speeds up to 25 km/h. For high-speed platforms like the Insane Orbit (95Nm assist up to 45 km/h), a brief safety orientation and safety helmet are provided by our hub staff before deployment on public city lanes.
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ 3 -->
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <span class="faq-question">What is the lifetime loop of the Solid-State battery cells?</span>
+                        <div class="faq-icon"></div>
+                    </div>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            Our proprietary solid-state cells are designed for exceptional thermal cycling durability. They carry an absolute warranty of 5 years or 100,000 kilometers with zero power degradation. After the battery lifecycle, our Amsterdam assembly floor provides free recycling swaps.
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ 4 -->
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <span class="faq-question">What is the current delivery window for custom configurator orders?</span>
+                        <div class="faq-icon"></div>
+                    </div>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            Because each custom e-bike carbon weave is vacuum-molded directly in our Netherlands plant, standard delivery coordinates in Western Europe take 10 to 14 business days. Intercontinental orders to North America and Asia take 18 to 22 business days.
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Transmit Confirmation Modal Overlay -->
+    <div id="booking-modal" class="modal-overlay flex-center">
+        <div class="modal-content glass-card">
+            <div class="modal-icon-glow flex-center">✔</div>
+            <h3 class="modal-title">TELEMETRY DEPLOYED</h3>
+            <p id="modal-custom-summary" class="modal-desc">Your booking request is securely transmitted. A test ride officer will verify your coordinates within 24 hours.</p>
+            <button id="modal-close-btn" class="btn btn-volt">Close Comms Channel</button>
+        </div>
+    </div>
+
+    <!-- Premium Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo-panel">
+                    <a href="index.html" class="logo">
+                        VOLT KINETIC<span class="logo-dot"></span>
+                    </a>
+                    <p>Building high-performance, carbon-neutral, IoT-integrated urban mobility systems for modern cityscapes.</p>
+                </div>
+                
+                <div>
+                    <h4 class="footer-title">Venture info</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">Our Vision</a></li>
+                        <li><a href="about.html#timeline">Milestones</a></li>
+                        <li><a href="about.html#team">Founding Pioneers</a></li>
+                        <li><a href="about.html#investors">Investor Relations</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-title">Urban Gear</h4>
+                    <ul class="footer-links">
+                        <li><a href="shop.html">Smart E-Bikes</a></li>
+                        <li><a href="shop.html">Smart E-Scooters</a></li>
+                        <li><a href="shop.html">Electric Boards</a></li>
+                        <li><a href="customizer.html">Visual Configurator</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h4 class="footer-title">Receive Dispatch Logs</h4>
+                    <p>Subscribe to receive startup updates, engineering logs, and retail stock drops.</p>
+                    <form class="newsletter-form" id="footer-newsletter-form" action="#" onsubmit="event.preventDefault(); alert('Telemetry channel confirmed. Welcome to the Volt Kinetic dispatch logs!'); this.reset();">
+                        <input type="email" class="newsletter-input" placeholder="Comms Frequency (Email)" required aria-label="Email address">
+                        <button type="submit" class="btn btn-volt newsletter-btn" aria-label="Subscribe">GO</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom flex-between">
+                <div>&copy; 2026 Volt Kinetic Inc. All telemetries logged.</div>
+                <div class="flex-center" style="gap: 2rem">
+                    <a href="#">Security Protocol</a>
+                    <a href="#">Comms Channels</a>
+                    <a href="#">Firmware Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
